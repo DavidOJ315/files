@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mechanicsFragment">
+
+    <fragment
+        android:id="@+id/mechanicsFragment"
+        android:name="com.bminituner.presentation.mechanics.MechanicsFragment"
+        android:label="fragment_mechanics"
+        tools:layout="@layout/fragment_mechanics" />
+    <fragment
+        android:id="@+id/learningFragment"
+        android:name="com.bminituner.presentation.learning.LearningFragment"
+        android:label="fragment_learning"
+        tools:layout="@layout/fragment_learning" />
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.bminituner.presentation.catalog.CatalogFragment"
+        android:label="fragment_catalog"
+        tools:layout="@layout/fragment_catalog" />
+    <fragment
+        android:id="@+id/electronicsFragment"
+        android:name="com.bminituner.presentation.electronics.ElectronicsFragment"
+        android:label="fragment_electronics"
+        tools:layout="@layout/fragment_electronics" />
+    <fragment
+        android:id="@+id/tuningFragment"
+        android:name="com.bminituner.presentation.tuning.TuningFragment"
+        android:label="fragment_tuning"
+        tools:layout="@layout/fragment_tuning" />
+</navigation>

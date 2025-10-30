@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/mechanicsFragment"
+        android:icon="@drawable/ic_mechanics"
+        android:title="@string/mechanics" />
+    <item
+        android:id="@+id/learningFragment"
+        android:icon="@drawable/ic_learning"
+        android:title="@string/learning" />
+    <item
+        android:id="@+id/catalogFragment"
+        android:icon="@drawable/ic_catalog"
+        android:title="@string/catalog" />
+    <item
+        android:id="@+id/electronicsFragment"
+        android:icon="@drawable/ic_electronics"
+        android:title="@string/electronics" />
+    <item
+        android:id="@+id/tuningFragment"
+        android:icon="@drawable/ic_tuning"
+        android:title="@string/tuning" />
+</menu>
