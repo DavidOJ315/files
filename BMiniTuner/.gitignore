@@ -1,0 +1,28 @@
+# IDE files
+.idea/
+*.iml
+
+# Local properties
+local.properties
+
+# Gradle files
+.gradle/
+build/
+
+# Misc
+.DS_Store
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.apks
+*.dex
+*.jar
+*.java
+*.class
+*.swp
+*~
+.externalNativeBuild
+.cxx
+*out*
